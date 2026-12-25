@@ -1,0 +1,31 @@
+Order_ID,Order_Date,Customer_Alias,Product,Qty,Unit_Price_BDT,Discount_BDT,Delivery_Fee_BDT,Payment_Method,Payment_Status,Courier,Tracking_ID,Courier_Status,Order_Status
+ORD-1001,2026-12-02,Customer-01,Cotton Kurti,1,1250,0,70,COD,Paid,Pathao Courier,TRK-7001,Delivered,Delivered
+ORD-1002,2026-12-03,Customer-02,Linen Shirt,1,1450,0,70,bKash,Paid,Steadfast,TRK-7002,In Transit,In Transit
+ORD-1003,2026-12-04,Customer-03,Printed Scarf,2,550,0,70,Card,Paid,RedX,TRK-7003,Pending Pickup,Pending Pickup
+ORD-1004,2026-12-05,Customer-04,Tote Bag,1,650,0,70,COD,Unpaid,Pathao Courier,TRK-7004,Returned,Returned
+ORD-1005,2026-12-06,Customer-05,Co-ord Set,1,1850,0,70,bKash,Paid,Steadfast,TRK-7005,Cancelled,Cancelled
+ORD-1006,2026-12-07,Customer-06,Cotton Kurti,2,1250,0,70,Card,Paid,RedX,TRK-7006,Delivered,Delivered
+ORD-1007,2026-12-08,Customer-07,Linen Shirt,1,1450,100,70,COD,Unpaid,Pathao Courier,TRK-7007,In Transit,In Transit
+ORD-1008,2026-12-09,Customer-08,Printed Scarf,1,550,0,70,bKash,Paid,Steadfast,TRK-7008,Pending Pickup,Pending Pickup
+ORD-1009,2026-12-10,Customer-09,Tote Bag,2,650,0,70,Card,Paid,RedX,TRK-7009,Returned,Returned
+ORD-1010,2026-12-11,Customer-10,Co-ord Set,1,1850,0,70,COD,Unpaid,Pathao Courier,TRK-7010,Cancelled,Cancelled
+ORD-1011,2026-12-12,Customer-11,Cotton Kurti,1,1250,0,70,bKash,Paid,Steadfast,TRK-7011,Delivered,Delivered
+ORD-1012,2026-12-13,Customer-12,Linen Shirt,2,1450,0,70,Card,Paid,RedX,TRK-7012,In Transit,In Transit
+ORD-1013,2026-12-14,Customer-13,Printed Scarf,1,550,0,70,COD,Unpaid,Pathao Courier,TRK-7013,Pending Pickup,Pending Pickup
+ORD-1014,2026-12-15,Customer-14,Tote Bag,1,650,100,70,bKash,Paid,Steadfast,TRK-7014,Returned,Returned
+ORD-1015,2026-12-16,Customer-15,Co-ord Set,2,1850,0,70,Card,Paid,RedX,TRK-7015,Cancelled,Cancelled
+ORD-1016,2026-12-17,Customer-16,Cotton Kurti,1,1250,0,70,COD,Paid,Pathao Courier,TRK-7016,Delivered,Delivered
+ORD-1017,2026-12-18,Customer-17,Linen Shirt,1,1450,0,70,bKash,Paid,Steadfast,TRK-7017,In Transit,In Transit
+ORD-1018,2026-12-19,Customer-18,Printed Scarf,2,550,0,70,Card,Paid,RedX,TRK-7018,Pending Pickup,Pending Pickup
+ORD-1019,2026-12-20,Customer-19,Tote Bag,1,650,0,70,COD,Unpaid,Pathao Courier,TRK-7019,Returned,Returned
+ORD-1020,2026-12-01,Customer-20,Co-ord Set,1,1850,0,70,bKash,Paid,Steadfast,TRK-7020,Cancelled,Cancelled
+ORD-1021,2026-12-02,Customer-21,Cotton Kurti,2,1250,100,70,Card,Paid,RedX,TRK-7021,Delivered,Delivered
+ORD-1022,2026-12-03,Customer-22,Linen Shirt,1,1450,0,70,COD,Unpaid,Pathao Courier,TRK-7022,In Transit,In Transit
+ORD-1023,2026-12-04,Customer-23,Printed Scarf,1,550,0,70,bKash,Paid,Steadfast,TRK-7023,Pending Pickup,Pending Pickup
+ORD-1024,2026-12-05,Customer-24,Tote Bag,2,650,0,70,Card,Paid,RedX,TRK-7024,Returned,Returned
+ORD-1025,2026-12-06,Customer-25,Co-ord Set,1,1850,0,70,COD,Unpaid,Pathao Courier,TRK-7025,Cancelled,Cancelled
+ORD-1026,2026-12-07,Customer-26,Cotton Kurti,1,1250,0,70,bKash,Paid,Steadfast,TRK-7026,Delivered,Delivered
+ORD-1027,2026-12-08,Customer-27,Linen Shirt,2,1450,0,70,Card,Paid,RedX,TRK-7027,In Transit,In Transit
+ORD-1028,2026-12-09,Customer-28,Printed Scarf,1,550,100,70,COD,Unpaid,Pathao Courier,TRK-7028,Pending Pickup,Pending Pickup
+ORD-1029,2026-12-10,Customer-29,Tote Bag,1,650,0,70,bKash,Paid,Steadfast,TRK-7029,Returned,Returned
+ORD-1030,2026-12-11,Customer-30,Co-ord Set,2,1850,0,70,Card,Paid,RedX,TRK-7030,Cancelled,Cancelled
